@@ -25,6 +25,7 @@
 import * as pingTools from './tools/ping.mjs';
 import * as policyTools from './tools/policy.mjs';
 import * as notesTools from './tools/notes.mjs';
+import * as laneTools from './tools/lane.mjs';
 
 export const pluginName = 'miri';
 
@@ -38,6 +39,7 @@ const TOOL_MODULES = [
   pingTools,
   policyTools,
   notesTools,
+  laneTools,
 ];
 
 // Config arrives as whatever the operator wrote; normalise it once.
